@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key><string>org.poise.posture</string>
+    <key>CFBundleName</key><string>NanoShrimp</string>
+    <key>CFBundleDisplayName</key><string>NanoShrimp</string>
+    <key>CFBundleExecutable</key><string>NanoShrimp</string>
+    <key>CFBundleIconFile</key><string>NanoShrimp.icns</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>1.2.0</string>
+    <key>CFBundleVersion</key><string>3</string>
+    <key>LSMinimumSystemVersion</key><string>14.0</string>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSCameraUsageDescription</key><string>NanoShrimp uses your camera to compare your posture with your upright position. Video stays on this Mac and is never recorded.</string>
+</dict>
+</plist>
